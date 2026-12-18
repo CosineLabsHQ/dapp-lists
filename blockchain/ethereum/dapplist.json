@@ -12569,5 +12569,18 @@
       "discord": "",
       "telegram": ""
     }
+  },
+  {
+    "logo_uri": "https://dapp-assets.getcosine.app/blockchain/ethereum/bitpont.png",
+    "name": "Bitpont",
+    "category": "DeFi",
+    "description": "Compare token swap quotes on Ethereum. Check the minimum received, gas estimate and fees for ETH to USDC before signing.",
+    "url": "https://www.bitpont.com/swap/ethereum/",
+    "verified": false,
+    "socials": {
+      "x": "https://x.com/bitpont",
+      "discord": "",
+      "telegram": "https://t.me/bitpont"
+    }
   }
 ]

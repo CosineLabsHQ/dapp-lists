@@ -2039,5 +2039,18 @@
       "discord": "https://discord.com/invite/bzUR2pXss6",
       "telegram": ""
     }
+  },
+  {
+    "logo_uri": "https://dapp-assets.getcosine.app/blockchain/avalanche/bitpont.png",
+    "name": "Bitpont",
+    "category": "DeFi",
+    "description": "Compare token swap quotes on Avalanche. Check the minimum received, gas estimate and fees for AVAX to USDC before signing.",
+    "url": "https://www.bitpont.com/swap/avalanche/",
+    "verified": false,
+    "socials": {
+      "x": "https://x.com/bitpont",
+      "discord": "",
+      "telegram": "https://t.me/bitpont"
+    }
   }
 ]
